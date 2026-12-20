@@ -11,6 +11,7 @@ Click [This Link](https://github.com/matthew44123/re-scmhelper/raw/main/re-scm-h
 
 
 Features:
+
  Better Displays:
  
  Quick Currency Conversion:Display how many keys equivalent to the item's price (key prices adjustable)

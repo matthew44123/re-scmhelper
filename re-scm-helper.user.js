@@ -4,6 +4,8 @@
 // @version      0.6.0
 // @description  Key & Metal converter, Unusual links/effects, Killstreak/Fabricator indicators, UI visibility controls, PriceDB links, and Quick Navigator for the new Steam Community Market UI
 // @match        https://steamcommunity.com/market*
+// @updateURL    https://github.com/matthew44123/re-scmhelper/raw/main/re-scm-helper.user.js
+// @downloadURL  https://github.com/matthew44123/re-scmhelper/raw/main/re-scm-helper.user.js
 // @grant        unsafeWindow
 // @grant        GM_xmlhttpRequest
 // @connect      pricedb.io
